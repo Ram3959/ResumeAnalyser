@@ -1,0 +1,111 @@
+.skills-match-panel { display: flex; flex-direction: column; gap: 20px; }
+.smp-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+
+/* Score row */
+.smp-score-row {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+/* Ring */
+.smp-ring-wrap {
+  position: relative;
+  width: 120px; height: 120px;
+  flex-shrink: 0;
+}
+.smp-ring-svg {
+  width: 120px; height: 120px;
+  transform: rotate(-90deg);
+}
+.smp-ring-track {
+  fill: none;
+  stroke: rgba(255,255,255,0.06);
+  stroke-width: 8;
+}
+.smp-ring-fill {
+  fill: none;
+  stroke-width: 8;
+  stroke-linecap: round;
+  stroke-dasharray: 251;
+  stroke-dashoffset: 251;
+  transition: stroke-dashoffset 1.4s cubic-bezier(0.4,0,0.2,1);
+  filter: drop-shadow(0 0 6px currentColor);
+}
+.smp-ring-center {
+  position: absolute;
+  inset: 0; display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+}
+.smp-ring-score {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.6rem; font-weight: 800; line-height: 1;
+}
+.smp-ring-label { font-size: 0.65rem; color: var(--text-muted); text-align: center; margin-top: 2px; }
+
+/* Summary */
+.smp-summary { flex: 1; min-width: 200px; display: flex; flex-direction: column; gap: 10px; }
+.smp-summary-title { font-size: 1.1rem; font-weight: 700; }
+.smp-summary-desc { font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6; }
+.smp-quick-stats { display: flex; gap: 16px; }
+.smp-stat { text-align: center; }
+.smp-stat-val { font-family: 'Space Grotesk', sans-serif; font-size: 1.1rem; font-weight: 700; }
+.smp-stat-label { font-size: 0.7rem; color: var(--text-muted); margin-top: 2px; }
+
+/* Skill groups */
+.skill-groups { display: flex; flex-direction: column; gap: 18px; }
+.skill-group { display: flex; flex-direction: column; gap: 10px; }
+.skill-group-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.skill-group-icon { font-size: 1rem; }
+.skill-group-title { flex: 1; }
+.skill-group-stats { font-size: 0.8rem; font-weight: 500; color: var(--text-muted); }
+.skill-tags-wrap { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* Tags */
+.skill-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.skill-matched {
+  background: rgba(16,185,129,0.12);
+  color: var(--accent-green);
+  border: 1px solid rgba(16,185,129,0.3);
+}
+.skill-missing {
+  background: rgba(244,63,94,0.08);
+  color: var(--accent-red);
+  border: 1px solid rgba(244,63,94,0.25);
+  opacity: 0.85;
+}
+.skill-dot { font-size: 0.7rem; font-weight: 700; }
+
+/* Warning */
+.smp-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px 16px;
+  background: rgba(244,63,94,0.08);
+  border: 1px solid rgba(244,63,94,0.25);
+  border-left: 3px solid var(--accent-red);
+  border-radius: var(--radius-md);
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+.smp-warning > span { color: var(--accent-red); font-size: 1rem; flex-shrink: 0; margin-top: 1px; }
+.smp-warning strong { color: var(--accent-red); }

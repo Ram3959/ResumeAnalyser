@@ -1,0 +1,71 @@
+.keyword-panel { display: flex; flex-direction: column; gap: 20px; }
+
+.kw-stats {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  background: var(--bg-glass);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+.kw-stat-item {
+  flex: 1;
+  padding: 16px 20px;
+  text-align: center;
+}
+.kw-stat-divider { width: 1px; background: var(--border-glass); align-self: stretch; }
+.kw-stat-num {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1;
+}
+.kw-stat-num.green  { color: var(--accent-green); }
+.kw-stat-num.red    { color: var(--accent-red); }
+.kw-stat-num.cyan   { color: var(--accent-cyan); }
+.kw-stat-label { font-size: 0.75rem; color: var(--text-muted); margin-top: 4px; }
+
+.kw-match-bar-wrap { display: flex; flex-direction: column; gap: 6px; }
+.kw-match-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+.kw-match-track {
+  height: 8px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.kw-match-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--accent-primary), var(--accent-cyan));
+  border-radius: 999px;
+  transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.kw-group { display: flex; flex-direction: column; gap: 10px; }
+.kw-group-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.kw-group-label.green { color: var(--accent-green); }
+.kw-group-label.red   { color: var(--accent-red); }
+.kw-group-label.amber { color: var(--accent-amber); }
+
+.kw-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.kw-tag {
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.kw-tag-found   { background: rgba(16,185,129,0.12); color: var(--accent-green);  border: 1px solid rgba(16,185,129,0.25); }
+.kw-tag-missing { background: rgba(244,63,94,0.1);   color: var(--accent-red);    border: 1px solid rgba(244,63,94,0.25); }
+.kw-tag-job     { background: rgba(245,158,11,0.1);  color: var(--accent-amber);  border: 1px solid rgba(245,158,11,0.25); }

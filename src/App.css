@@ -1,0 +1,116 @@
+.app {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ─── Analyser Section ── */
+.analyser-section {
+  position: relative;
+  z-index: 1;
+  padding: 100px 24px 80px;
+}
+.analyser-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Upload view */
+.analyser-upload-view {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.analyser-header { text-align: center; }
+.analyser-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  margin: 10px 0 14px;
+}
+.analyser-subtitle {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+/* Job Description Input */
+.jd-input-wrap { padding: 20px 24px; display: flex; flex-direction: column; gap: 10px; }
+.jd-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.jd-optional { color: var(--text-muted); font-weight: 400; }
+.jd-textarea {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-family: 'Inter', sans-serif;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  padding: 12px 14px;
+  resize: vertical;
+  width: 100%;
+  outline: none;
+  transition: var(--transition);
+}
+.jd-textarea::placeholder { color: var(--text-muted); }
+.jd-textarea:focus {
+  border-color: var(--accent-primary);
+  background: rgba(99,102,241,0.04);
+  box-shadow: 0 0 0 3px rgba(99,102,241,0.1);
+}
+
+/* Error banner */
+.error-banner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  background: rgba(244,63,94,0.1);
+  border: 1px solid rgba(244,63,94,0.3);
+  border-radius: var(--radius-md);
+  color: var(--accent-red);
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+/* Tips row */
+.analyser-tips { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.tip-chip {
+  padding: 7px 14px;
+  background: var(--bg-glass);
+  border: 1px solid var(--border-glass);
+  border-radius: 999px;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+/* ─── Footer ── */
+.footer {
+  margin-top: auto;
+  padding: 36px 24px;
+  border-top: 1px solid var(--border-glass);
+  position: relative;
+  z-index: 1;
+}
+.footer-inner { max-width: 1200px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; gap: 8px; }
+.footer-brand {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+.footer-text { font-size: 0.82rem; color: var(--text-muted); }

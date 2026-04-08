@@ -1,0 +1,18 @@
+.breakdown-section { display: flex; flex-direction: column; gap: 16px; }
+.breakdown-list { display: flex; flex-direction: column; gap: 14px; }
+.breakdown-item { display: flex; flex-direction: column; gap: 6px; }
+.breakdown-header { display: flex; justify-content: space-between; align-items: center; }
+.breakdown-label { font-size: 0.88rem; font-weight: 500; color: var(--text-secondary); }
+.breakdown-score { font-size: 0.88rem; font-weight: 700; }
+.breakdown-track {
+  height: 7px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.breakdown-fill {
+  height: 100%;
+  border-radius: 999px;
+  width: 0%;
+  transition: width 1s cubic-bezier(0.4, 0, 0.2, 1);
+}
